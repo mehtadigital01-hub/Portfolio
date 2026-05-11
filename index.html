@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Manoj Mehta - Performance Marketing Specialist. Reducing cost per lead and scaling campaigns that convert across Google Ads, Meta Ads, and SEO.">
+<meta name="keywords" content="Performance Marketing, Google Ads, Meta Ads, SEO, Digital Marketing, Lead Generation">
+<meta name="author" content="Manoj Mehta">
+<title>Manoj Mehta - Performance Marketing Specialist</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+  line-height: 1.6;
+  color: var(--color-text-primary);
+  background: var(--color-background-primary);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+:root {
+  --primary-blue: #0066cc;
+  --primary-dark: #0052a3;
+  --accent-orange: #ff6b35;
+  --color-background-primary: #ffffff;
+  --color-background-secondary: #f5f7fa;
+  --color-text-primary: #1a1a1a;
+  --color-text-secondary: #666666;
+  --color-border-tertiary: #e0e0e0;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-background-primary: #0d1117;
+    --color-background-secondary: #161b22;
+    --color-text-primary: #e6edf3;
+    --color-text-secondary: #8b949e;
+    --color-border-tertiary: #30363d;
+  }
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+header {
+  padding: 60px 0 40px;
+  border-bottom: 1px solid var(--color-border-tertiary);
+}
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 40px;
+  gap: 32px;
+}
+
+.header-left h1 {
+  font-size: 48px;
+  font-weight: 500;
+  line-height: 1.1;
+  margin-bottom: 12px;
+  color: var(--color-text-primary);
+}
+
+.header-left .role {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--primary-blue);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: 20px;
+}
+
+.header-left .tagline {
+  font-size: 18px;
+  color: var(--color-text-secondary);
+  line-height: 1.7;
+  max-width: 600px;
+  margin-bottom: 0;
+}
+
+.header-right {
+  text-align: right;
+}
+
+.contact-info {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  margin-bottom: 8px;
+}
+
+.contact-link {
+  color: var(--primary-blue);
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.contact-link:hover {
+  text-decoration: underline;
+}
+
+.key-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 32px;
+}
+
+.metric-item {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.metric-number {
+  font-size: 28px;
+  font-weight: 500;
+  color: var(--primary-blue);
+  min-width: 120px;
+  line-height: 1.2;
+}
+
+.metric-label {
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  padding-top: 4px;
+}
+
+section {
+  padding: 60px 0;
+  border-bottom: 1px solid var(--color-border-tertiary);
+}
+
+section:last-of-type {
+  border-bottom: none;
+}
+
+section h2 {
+  font-size: 32px;
+  font-weight: 500;
+  margin-bottom: 12px;
+  color: var(--color-text-primary);
+}
+
+.section-intro {
+  font-size: 16px;
+  color: var(--color-text-secondary);
+  margin-bottom: 36px;
+  max-width: 700px;
+  line-height: 1.8;
+}
+
+.campaigns-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.campaign-card {
+  border: 1px solid var(--color-border-tertiary);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--color-background-secondary);
+  transition: all 0.3s ease;
+}
+
+.campaign-card:hover {
+  border-color: var(--primary-blue);
+  box-shadow: 0 6px 20px rgba(0, 102, 204, 0.12);
+  transform: translateY(-4px);
+}
+
+.campaign-header {
+  background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-dark) 100%);
+  padding: 24px;
+  color: white;
+}
+
+.campaign-platform {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  opacity: 0.85;
+  margin-bottom: 8px;
+}
+
+.campaign-title {
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.campaign-body {
+  padding: 24px;
+}
+
+.metric-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 14px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid var(--color-border-tertiary);
+}
+
+.metric-row:last-child {
+  padding-bottom: 0;
+  margin-bottom: 0;
+  border-bottom: none;
+}
+
+.metric-name {
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  font-weight: 500;
+}
+
+.metric-value {
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--accent-orange);
+}
+
+.certifications-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.cert-item {
+  background: var(--color-background-secondary);
+  border: 1px solid var(--color-border-tertiary);
+  border-radius: 10px;
+  padding: 20px 16px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  transition: all 0.2s;
+  cursor: default;
+}
+
+.cert-item:hover {
+  border-color: var(--primary-blue);
+  background: rgba(0, 102, 204, 0.04);
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 36px;
+  margin-bottom: 40px;
+}
+
+.skill-category {
+  display: flex;
+  flex-direction: column;
+}
+
+.skill-category h3 {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--primary-blue);
+  margin-bottom: 16px;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-tag {
+  background: var(--color-background-secondary);
+  border: 1px solid var(--color-border-tertiary);
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  color: var(--color-text-primary);
+  font-weight: 400;
+  transition: all 0.2s;
+}
+
+.skill-tag:hover {
+  border-color: var(--primary-blue);
+  background: rgba(0, 102, 204, 0.05);
+}
+
+.experience-block {
+  margin-bottom: 40px;
+  padding-bottom: 36px;
+  border-bottom: 1px solid var(--color-border-tertiary);
+}
+
+.experience-block:last-child {
+  border-bottom: none;
+}
+
+.exp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 8px;
+  gap: 16px;
+}
+
+.exp-title {
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
+
+.exp-date {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  white-space: nowrap;
+}
+
+.exp-company {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  margin-bottom: 16px;
+}
+
+.exp-bullets {
+  list-style: none;
+  padding-left: 0;
+}
+
+.exp-bullets li {
+  font-size: 15px;
+  color: var(--color-text-primary);
+  margin-bottom: 12px;
+  line-height: 1.7;
+  padding-left: 20px;
+  position: relative;
+}
+
+.exp-bullets li:before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: var(--accent-orange);
+  font-weight: 600;
+}
+
+.cta-banner {
+  background: var(--color-background-secondary);
+  border: 2px solid var(--color-border-tertiary);
+  border-radius: 12px;
+  padding: 40px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.cta-banner h2 {
+  margin-bottom: 12px;
+}
+
+.cta-banner p {
+  color: var(--color-text-secondary);
+  margin-bottom: 28px;
+  font-size: 16px;
+}
+
+.cta-buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 14px 32px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: inline-block;
+}
+
+.btn-primary {
+  background: var(--primary-blue);
+  color: white;
+}
+
+.btn-primary:hover {
+  background: var(--primary-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 102, 204, 0.3);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--primary-blue);
+  border: 2px solid var(--primary-blue);
+}
+
+.btn-secondary:hover {
+  background: rgba(0, 102, 204, 0.08);
+}
+
+.footer-text {
+  text-align: center;
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  padding-top: 24px;
+  border-top: 1px solid var(--color-border-tertiary);
+}
+
+.performance-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 28px;
+  margin-bottom: 40px;
+}
+
+.perf-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.perf-label {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.perf-bar-container {
+  background: var(--color-background-secondary);
+  height: 10px;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.perf-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary-blue), #0088ff);
+  border-radius: 6px;
+}
+
+.perf-value {
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--accent-orange);
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  header {
+    padding: 40px 0 30px;
+  }
+
+  .header-top {
+    flex-direction: column;
+    margin-bottom: 24px;
+  }
+
+  .header-right {
+    text-align: left;
+  }
+
+  .header-left h1 {
+    font-size: 36px;
+  }
+
+  section {
+    padding: 40px 0;
+  }
+
+  section h2 {
+    font-size: 24px;
+  }
+
+  .campaigns-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .key-metrics {
+    grid-template-columns: 1fr;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cta-buttons {
+    flex-direction: column;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .exp-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="header-top">
+      <div class="header-left">
+        <div class="role">Performance Marketing Specialist</div>
+        <h1>Manoj Mehta</h1>
+        <p class="tagline">I reduce your cost per lead while scaling campaigns that convert. With 8+ years in digital marketing and 3+ years managing paid channels, I've turned ad spend into predictable growth — currently managing 6+ Google Ads accounts in Canada with a blended CPC 70% below industry benchmarks.</p>
+      </div>
+      <div class="header-right">
+        <div class="contact-info">📍 Ahmedabad, India</div>
+        <div class="contact-info"><a href="tel:+917976937164" class="contact-link">+91 7976 937 164</a></div>
+        <div class="contact-info"><a href="mailto:manojkmehta012@gmail.com" class="contact-link">manojkmehta012@gmail.com</a></div>
+        <div class="contact-info"><a href="https://linkedin.com/in/imanojmehta" class="contact-link">LinkedIn Profile</a></div>
+      </div>
+    </div>
+
+    <div class="key-metrics" id="keyMetrics"></div>
+  </div>
+</header>
+
+<main>
+  <!-- Campaigns Section -->
+  <section>
+    <div class="container">
+      <h2>Campaign Results That Drive Revenue</h2>
+      <p class="section-intro">Real metrics from active campaigns across Google Ads, Meta Ads, and e-commerce platforms. These aren't averages — they're consistent results from engineered systems that reduce noise and optimize for efficiency.</p>
+      <div class="campaigns-grid" id="campaignsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Performance Section -->
+  <section>
+    <div class="container">
+      <h2>Performance At Scale</h2>
+      <p class="section-intro">How my approach stacks against industry benchmarks and scales across multiple accounts without losing efficiency.</p>
+      <div class="performance-metrics" id="performanceMetrics"></div>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section>
+    <div class="container">
+      <h2>Verified Expertise</h2>
+      <p class="section-intro">Industry certifications backing capability across paid channels, SEO, analytics, and marketing automation.</p>
+      <div class="certifications-container" id="certificationsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section>
+    <div class="container">
+      <h2>Core Competencies</h2>
+      <p class="section-intro">Technical and strategic skills that drive real results across the marketing funnel.</p>
+      <div class="skills-grid" id="skillsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section>
+    <div class="container">
+      <h2>Professional Experience</h2>
+      <p class="section-intro">8+ years building and scaling digital marketing systems across healthcare, real estate, e-commerce, and creative production.</p>
+      <div id="experienceList"></div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section>
+    <div class="container">
+      <div class="cta-banner">
+        <h2>Let's Build a System That Scales</h2>
+        <p>Whether you're managing $5K or $50K monthly ad spend, I'll audit your current setup and engineer a strategy that reduces cost while increasing volume.</p>
+        <div class="cta-buttons">
+          <a href="mailto:manojkmehta012@gmail.com" class="btn btn-primary">Start a Conversation</a>
+          <a href="https://linkedin.com/in/imanojmehta" class="btn btn-secondary">Connect on LinkedIn</a>
+        </div>
+      </div>
+
+      <p class="footer-text">Currently scaling real estate, healthcare & e-commerce brands across North America and India using Google Ads, Meta Ads, and SEO-first growth systems.</p>
+    </div>
+  </section>
+</main>
+
+<script>
+const portfolioData = {
+  keyMetrics: [
+    { number: "$6.26", label: "Lowest Cost Per Lead Achieved" },
+    { number: "544", label: "Leads from Single Campaign" },
+    { number: "CA$0.58", label: "Best Google Ads CPC" },
+    { number: "3,200%", label: "Peak ROI Delivered" }
+  ],
+
+  campaigns: [
+    {
+      platform: "Meta Ads — Real Estate Lead Generation",
+      title: "Video Campaign Ontario",
+      metrics: [
+        { name: "Cost Per Lead", value: "$6.62" },
+        { name: "Total Leads Generated", value: "544" },
+        { name: "Total Spend", value: "$3,599" }
+      ]
+    },
+    {
+      platform: "Google Ads — Real Estate Trend Capture",
+      title: "Mata (TCU) Portfolio",
+      metrics: [
+        { name: "Cost Per Click", value: "CA$0.58" },
+        { name: "30-Day Impressions", value: "273K" },
+        { name: "Click Volume", value: "2,790" }
+      ]
+    },
+    {
+      platform: "Meta Ads — Micro-Budget Testing",
+      title: "Mata Living 16/04",
+      metrics: [
+        { name: "Cost Per Result", value: "$0.05" },
+        { name: "Contact Page Visits", value: "6,486" },
+        { name: "Budget Deployed", value: "$297" }
+      ]
+    },
+    {
+      platform: "Google Ads — Apartment Building TCU",
+      title: "Ori (TCU) Campaign",
+      metrics: [
+        { name: "Opportunity Score", value: "97/100" },
+        { name: "Click-Through Rate", value: "~2.85%" },
+        { name: "Cost Per Click", value: "CA$0.67" }
+      ]
+    },
+    {
+      platform: "Meta Ads — Brand Awareness",
+      title: "Awareness Campaign 10/09/25",
+      metrics: [
+        { name: "Total Reach", value: "219K" },
+        { name: "Cost Per 1K Impressions", value: "$3.00" },
+        { name: "Total Spend", value: "$658" }
+      ]
+    },
+    {
+      platform: "Organic + Paid Social — E-Commerce",
+      title: "Ecofynd Instagram Growth",
+      metrics: [
+        { name: "Followers Built", value: "177K" },
+        { name: "Posts Published", value: "1,004+" },
+        { name: "Avg Likes Per Post", value: "28K" }
+      ]
+    }
+  ],
+
+  performance: [
+    { label: "Google Ads CPC vs Industry Benchmark", value: "70% below", barWidth: 30 },
+    { label: "Meta Lead Efficiency (CPL)", value: "$6.26", barWidth: 85 },
+    { label: "COOLAID Portfolio Accounts Managed", value: "6+ Active", barWidth: 92 },
+    { label: "Monthly Ad Spend Managed", value: "$11K+", barWidth: 95 }
+  ],
+
+  certifications: [
+    "Google Ads Certified",
+    "Google Analytics 4 Certified",
+    "Meta Blueprint Certified",
+    "Ahrefs SEO Certified",
+    "HubSpot Content Marketing",
+    "LinkedIn Marketing Certified",
+    "Semrush SEO Tools",
+    "Diploma Digital Marketing"
+  ],
+
+  skills: [
+    {
+      category: "Paid Media Mastery",
+      items: [
+        "Google Ads (Search, Display, PMax, TCU)",
+        "Meta Ads (Lead Gen, Conversions, Awareness)",
+        "Smart Bidding & CBO/ABO Strategy",
+        "MCC Account Management",
+        "LinkedIn & YouTube Ads"
+      ]
+    },
+    {
+      category: "Technical SEO & Growth",
+      items: [
+        "On-Page & Technical SEO Optimization",
+        "Keyword Research & Clustering",
+        "Shopify SEO Architecture",
+        "Core Web Vitals & Schema Markup",
+        "Link Building & Off-Page Strategy"
+      ]
+    },
+    {
+      category: "Data & Analytics",
+      items: [
+        "Google Analytics 4 (GA4)",
+        "Google Tag Manager (GTM)",
+        "UTM Architecture & Tracking",
+        "Attribution Modeling",
+        "Looker Studio Reporting"
+      ]
+    },
+    {
+      category: "Funnel Architecture",
+      items: [
+        "Full-Funnel Strategy (TOFU/MOFU/BOFU)",
+        "Lead Generation Systems",
+        "Retargeting & Lookalike Audiences",
+        "Conversion Rate Optimization",
+        "Portfolio Management"
+      ]
+    },
+    {
+      category: "Creative & Automation",
+      items: [
+        "Ad Creative Development & Testing",
+        "Performance Max & Advantage+",
+        "UGC & Video Strategy",
+        "AI Automation Tools",
+        "Marketing Stack Integration"
+      ]
+    },
+    {
+      category: "Platforms & Tools",
+      items: [
+        "Shopify & WooCommerce",
+        "SEMrush, Moz, Ubersuggest",
+        "Meta Business Suite",
+        "WordPress & CMS",
+        "Brevo, Mailchimp, GHL"
+      ]
+    }
+  ],
+
+  experience: [
+    {
+      title: "Digital Marketing Executive",
+      company: "WeFive Solutions — Ahmedabad, India",
+      date: "July 2025 – Present",
+      bullets: [
+        "Lead performance strategist for COOLAID Studios MCC — managing 6+ active Google Ads accounts for Canadian real estate and construction brands.",
+        "Mata Living (TCU): Generated 2,790 clicks at CA$0.58 CPC from 273,000 impressions — delivering portfolio's most cost-efficient account performance.",
+        "Ori Apartments (TCU): Achieved 97/100 Meta Opportunity Score with ~2.85% CTR — exceeding Google Search industry benchmarks.",
+        "Blended portfolio CPC of CA$0.98 — 70% below the CA$2–$6+ Canadian real estate industry standard."
+      ]
+    },
+    {
+      title: "SEO & Digital Marketing Specialist",
+      company: "Platinum Infotech — Client: Ecofynd (Shopify E-Commerce)",
+      date: "Jan 2024 – Jun 2025",
+      bullets: [
+        "Full-scope SEO: Improved organic rankings across 15+ product categories through metadata optimization, technical audits, and structured link building.",
+        "Social Growth: Scaled Instagram to 177,000+ followers with 1,004+ posts averaging 28,000+ likes per post.",
+        "Paid Campaigns: Designed and optimized Meta and Google Ads campaigns with A/B creative testing and budget optimization.",
+        "Content Production: Created SEO-optimized blog content and short-form video for product storytelling across multi-platform calendar."
+      ]
+    },
+    {
+      title: "Social Media Manager",
+      company: "iKshana Productions — Photography & Cinematography Studio",
+      date: "Oct 2024 – Present",
+      bullets: [
+        "Global Brand Authority: Grew Unsplash profile to 5,000,000+ total views (2.34M in first 3 months) — achieving Top 10% Global Contributor ranking.",
+        "Social Scaling: Increased Instagram Reel reach from 1,000–3,000 per post to 10,000–104,000 per post through data-driven content sequencing.",
+        "Multi-Platform Strategy: Managed Instagram, Facebook, YouTube, and Pinterest with optimized content calendar and hashtag research."
+      ]
+    },
+    {
+      title: "Assistant Marketing & Billing Executive",
+      company: "Apollo Hospitals International Ltd. — Ahmedabad",
+      date: "2018 – 2023 (5 Years)",
+      bullets: [
+        "Lead Generation: Generated 350–650 qualified patient leads per month consistently — estimated 21,000+ lifetime inquiries over 5 years.",
+        "Campaign Management: Planned and executed integrated Facebook and newspaper campaigns targeting patients by condition, geography, and demographics.",
+        "Financial Operations: Managed billing, insurance claims, CME programs, and OPD scheduling across multiple hospital locations."
+      ]
+    }
+  ]
+};
+
+// Render Key Metrics
+const metricsContainer = document.getElementById('keyMetrics');
+portfolioData.keyMetrics.forEach(metric => {
+  const html = `
+    <div class="metric-item">
+      <div>
+        <div class="metric-number">${metric.number}</div>
+        <div class="metric-label">${metric.label}</div>
+      </div>
+    </div>
+  `;
+  metricsContainer.innerHTML += html;
+});
+
+// Render Campaigns
+const campaignsContainer = document.getElementById('campaignsGrid');
+portfolioData.campaigns.forEach(campaign => {
+  const metricsHtml = campaign.metrics.map(m => `
+    <div class="metric-row">
+      <span class="metric-name">${m.name}</span>
+      <span class="metric-value">${m.value}</span>
+    </div>
+  `).join('');
+
+  const html = `
+    <div class="campaign-card">
+      <div class="campaign-header">
+        <div class="campaign-platform">${campaign.platform}</div>
+        <h3 class="campaign-title">${campaign.title}</h3>
+      </div>
+      <div class="campaign-body">
+        ${metricsHtml}
+      </div>
+    </div>
+  `;
+  campaignsContainer.innerHTML += html;
+});
+
+// Render Performance Metrics
+const performanceContainer = document.getElementById('performanceMetrics');
+portfolioData.performance.forEach(perf => {
+  const html = `
+    <div class="perf-item">
+      <div class="perf-label">${perf.label}</div>
+      <div class="perf-bar-container">
+        <div class="perf-bar-fill" style="width: ${perf.barWidth}%;"></div>
+      </div>
+      <div class="perf-value">${perf.value}</div>
+    </div>
+  `;
+  performanceContainer.innerHTML += html;
+});
+
+// Render Certifications
+const certsContainer = document.getElementById('certificationsGrid');
+portfolioData.certifications.forEach(cert => {
+  const html = `<div class="cert-item">${cert}</div>`;
+  certsContainer.innerHTML += html;
+});
+
+// Render Skills
+const skillsContainer = document.getElementById('skillsGrid');
+portfolioData.skills.forEach(skillGroup => {
+  const tagsHtml = skillGroup.items.map(item => `<div class="skill-tag">${item}</div>`).join('');
+  const html = `
+    <div class="skill-category">
+      <h3>${skillGroup.category}</h3>
+      <div class="skill-tags">${tagsHtml}</div>
+    </div>
+  `;
+  skillsContainer.innerHTML += html;
+});
+
+// Render Experience
+const expContainer = document.getElementById('experienceList');
+portfolioData.experience.forEach(exp => {
+  const bulletsHtml = exp.bullets.map(bullet => `<li>${bullet}</li>`).join('');
+  const html = `
+    <div class="experience-block">
+      <div class="exp-header">
+        <div>
+          <div class="exp-title">${exp.title}</div>
+          <div class="exp-company">${exp.company}</div>
+        </div>
+        <div class="exp-date">${exp.date}</div>
+      </div>
+      <ul class="exp-bullets">${bulletsHtml}</ul>
+    </div>
+  `;
+  expContainer.innerHTML += html;
+});
+</script>
+
+</body>
+</html>
